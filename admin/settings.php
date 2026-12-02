@@ -69,6 +69,7 @@ $systemInfo = [
 
 $page_title = 'System Settings';
 include __DIR__ . '/../includes/header.php';
+include __DIR__ . '/../includes/admin_nav.php';
 ?>
 
 

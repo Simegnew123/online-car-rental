@@ -5,6 +5,7 @@ requireAdmin();
 
 $page_title = 'GPS Tracking';
 include __DIR__ . '/../includes/header.php';
+include __DIR__ . '/../includes/admin_nav.php';
 ?>
 
 <h2 class="page-title">Real-Time GPS Fleet Tracking</h2>

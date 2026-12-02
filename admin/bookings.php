@@ -65,6 +65,7 @@ $bookings = db()->query($sql)->fetchAll();
 
 $page_title = 'Manage Bookings';
 include __DIR__ . '/../includes/header.php';
+include __DIR__ . '/../includes/admin_nav.php';
 ?>
 
 <div class="section-header">

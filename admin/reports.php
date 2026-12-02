@@ -34,6 +34,7 @@ $carTypes = db()->query(
 )->fetchAll();
 
 include __DIR__ . '/../includes/header.php';
+include __DIR__ . '/../includes/admin_nav.php';
 ?>
 
 <h2 class="page-title">Reports & Analytics</h2>

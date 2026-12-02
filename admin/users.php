@@ -30,6 +30,7 @@ $users = db()->query('SELECT * FROM users ORDER BY created_at DESC')->fetchAll()
 
 $page_title = 'Manage Users';
 include __DIR__ . '/../includes/header.php';
+include __DIR__ . '/../includes/admin_nav.php';
 ?>
 
 <h2 class="page-title">Manage Users</h2>

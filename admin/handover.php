@@ -28,6 +28,7 @@ if (!empty($b['insurance'])) $addons[] = 'Insurance';
 
 $page_title = 'Handover Checklist';
 include __DIR__ . '/../includes/header.php';
+include __DIR__ . '/../includes/admin_nav.php';
 ?>
 
 <div class="section-header no-print">

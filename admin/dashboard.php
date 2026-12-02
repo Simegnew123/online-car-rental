@@ -6,6 +6,7 @@ requireAdmin();
 $page_title = 'Admin Dashboard';
 $use_charts = true;
 include __DIR__ . '/../includes/header.php';
+include __DIR__ . '/../includes/admin_nav.php';
 ?>
 
 <h2 class="page-title">Admin Dashboard</h2>
