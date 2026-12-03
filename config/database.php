@@ -1,17 +1,25 @@
 <?php
 // =====================================================
-// Database Configuration (XAMPP / WAMP)
+// Database Configuration
+// Works on XAMPP locally AND on Render (cloud) via env vars
 // =====================================================
 
 define('APP_NAME', 'Online Car Rental System');
-define('APP_URL',  'http://localhost:8080/online-car-rental');
 
-// Database credentials — default XAMPP settings
-define('DB_HOST', 'localhost');
-define('DB_PORT', '3306');
-define('DB_NAME', 'car_rental_db');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+// APP_URL: use RENDER env var if set, otherwise local XAMPP default
+if (getenv('RENDER')) {
+    // On Render, the app is at the root of the domain
+    define('APP_URL', rtrim(getenv('RENDER_EXTERNAL_URL') ?: 'https://' . getenv('RENDER_SERVICE_NAME') . '.onrender.com', '/'));
+} else {
+    define('APP_URL', getenv('APP_URL') ?: 'http://localhost:8080/online-car-rental');
+}
+
+// Database credentials — use env vars on Render, XAMPP defaults locally
+define('DB_HOST', getenv('DB_HOST') ?: 'localhost');
+define('DB_PORT', getenv('DB_PORT') ?: '3306');
+define('DB_NAME', getenv('DB_NAME') ?: 'car_rental_db');
+define('DB_USER', getenv('DB_USER') ?: 'root');
+define('DB_PASS', getenv('DB_PASS') ?: '');
 
 // Upload paths
 define('UPLOAD_DIR', __DIR__ . '/../uploads/');
